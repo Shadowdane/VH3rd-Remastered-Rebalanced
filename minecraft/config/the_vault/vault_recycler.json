@@ -2,11 +2,11 @@
     "processingTickTime": 20,
     "greedCoinsPerEtchingTier": 0.5,
     "additionalOutputRarityChances": {
-        "SCRAPPY": 0.025,
-        "COMMON": 0.25,
-        "RARE": 0.5,
-        "EPIC": 0.75,
-        "OMEGA": 0.9
+        "SCRAPPY": 0.05,
+        "COMMON": 0.30,
+        "RARE": 0.50,
+        "EPIC": 0.70,
+        "OMEGA": 0.90
     },
     "recyclingOutput": {
         "the_vault:augment": {
@@ -85,7 +85,7 @@
             },
             "extraOutput2": {
                 "conditionalOutputs": {},
-                "chance": 0.25,
+                "chance": 0.05,
                 "stack": {
                     "item": "the_vault:vault_scrap"
                 },
@@ -185,7 +185,7 @@
             },
             "extraOutput2": {
                 "conditionalOutputs": {},
-                "chance": 0.25,
+                "chance": 0.05,
                 "stack": {
                     "item": "the_vault:vault_scrap"
                 },
@@ -257,7 +257,7 @@
             },
             "extraOutput2": {
                 "conditionalOutputs": {},
-                "chance": 0.25,
+                "chance": 0.05,
                 "stack": {
                     "item": "the_vault:vault_scrap"
                 },
