@@ -10,11 +10,11 @@ Integrated the previous v3.0.1 rebalance changes into the updated v4.0.1 modpack
 
 ## Vault Recycler
 
-The stock v4 modpack removed the drop chance for Netherite Scrap & Faceted Focus from the Vault Recycler.  The Rebalanced config restores the bonus drop chance for both with adjusted rates based on gear rarity. Higher-rarity gear has a greater chance of receiving bonus rewards, with Omega gear having the highest chance.
+The Vault mod removed the drop chance for Faceted Focii from the Vault Recycler except for Legendary gear, this has been forced in the java code and can no longer be adjusted through configuration changes.  Instead we have restored a small drop chance for Netherite Scrap and also increased the drop chance for Vault Scrap.
 
-- Netherite Scrap: 0.005% to 0.4% drop chance
-- Faceted Focus (Non-Legendary Gear): 0.25% to 60% drop chance
-- Faceted Focus (Legendary Gear): 1% to 80% drop chance
+## Completion Crates (Faceted Focus)
+
+To account for the significant nerf of Faceted Focii, they have been added into the completion crate rewards loot pool after level 20.
 
 ## Champions Loot Table
 
@@ -22,6 +22,8 @@ Redesigned the loot table for Champions, retained the regular Vault Gear items b
 
 - Champions Loot (Levels 0-49) added: jewel pouch, bitter lemon, pog, mod box, mango, trinket
 - Champions Loot (Level 50+) added: jewel pouch, bitter lemon, pog, mod box, mango, sour orange, echo gem, trinket
+
+---------------------------------------------
 
 # Loot Balance Changes
 
@@ -84,6 +86,7 @@ These are very rare Wooden Barrels that spawn after level 50, with an increased 
 - Split gear reward pools with multiple rolls into separate Armor and Weapon/Accessory pools.
 - Added a small amount of guaranteed Vault Bronze to early-game Completion Crates.
 - Added a chance for Magnets to appear in Completion Crates.
+- Added a chance for Faceted Focii to drop at level 20 or higher.
 - Slightly increased the amount of Vault Gold received.
 
 ### Elixir Objective
