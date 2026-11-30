@@ -1,23 +1,23 @@
 {
   "minimumFury": 10,
-  "healthPercentPerFury": 2.55,
-  "damagePercentPerFury": 5.0,
+  "healthPercentPerFury": 1.5,
+  "damagePercentPerFury": 2.25,
   "sealedRunesAddFury": true,
-  "healthPercentPerExtraPlayer": 80.0,
-  "referenceAttackDamage": 37.0,
+  "healthPercentPerExtraPlayer": 75.0,
+  "referenceAttackDamage": 28.0,
   "fullScalingFury": 100.0,
   "arenaRadius": 14.5,
   "curtainDamagePercentPerSecond": 20.0,
   "mechanicArmourSharePercent": 50.0,
-  "firstAttackTicks": 40,
+  "firstAttackTicks": 80,
   "rangedFalloff": {
-    "fullDamageUpToBlocks": 5.0,
-    "lowestDamageFromBlocks": 14.0,
-    "maxReductionPercent": 65.0
+    "fullDamageUpToBlocks": 3.0,
+    "lowestDamageFromBlocks": 12.0,
+    "maxReductionPercent": 70.0
   },
   "dodgeRule": {
     "walkBlocksPerSecond": 4.3,
-    "reactionSeconds": 0.25,
+    "reactionSeconds": 0.4,
     "meleeSpotBlocks": 2.5,
     "holdsKnobsBack": true
   },
@@ -194,7 +194,7 @@
       "name": "Golem",
       "bossSpeedBlocksPerSecond": 3.0,
       "rotationGapTicks": 70,
-      "calmTicksBetweenAttacks": 24,
+      "calmTicksBetweenAttacks": 25,
       "rotation": [
         "golem_slam",
         "golem_throw",
@@ -210,7 +210,7 @@
       "name": "Boogieman",
       "bossSpeedBlocksPerSecond": 6.0,
       "rotationGapTicks": 64,
-      "calmTicksBetweenAttacks": 10,
+      "calmTicksBetweenAttacks": 12,
       "rotation": [
         "boogie_slash",
         "boogie_leap",
@@ -234,8 +234,8 @@
       "waveLead": 10.0,
       "waveSpeed": 0.4,
       "waveHeight": 0.55,
-      "damage": 90.0,
-      "waveDamage": 40.0
+      "damage": 62.0,
+      "waveDamage": 28.0
     },
     "golem_throw": {
       "windupAt3": 18.0,
@@ -247,7 +247,7 @@
       "threeFrom": 35.0,
       "gap": 6.0,
       "handBack": 16.0,
-      "damage": 60.0
+      "damage": 42.0
     },
     "golem_clap": {
       "windupAt3": 30.0,
@@ -259,13 +259,13 @@
       "fanFrom": 20.0,
       "spread": 26.0,
       "turnRate": 0.12,
-      "damage": 30.0
+      "damage": 22.0
     },
     "golem_punch": {
       "speed": 1.0,
       "reach": 3.8,
       "arc": 90.0,
-      "damage": 37.0
+      "damage": 26.0
     },
     "boogie_leap": {
       "chaseAt3": 14.0,
@@ -278,7 +278,7 @@
       "threeFrom": 30.0,
       "height": 3.0,
       "gap": 4.0,
-      "damage": 80.0
+      "damage": 56.0
     },
     "boogie_step": {
       "lockAt3": 18.0,
@@ -292,7 +292,7 @@
       "secondFrom": 25.0,
       "gap": 8.0,
       "slashSpeed": 1.5,
-      "damage": 70.0
+      "damage": 48.0
     },
     "boogie_slash": {
       "warnAt3": 14.0,
@@ -305,13 +305,13 @@
       "mirrorWarnAt3": 14.0,
       "mirrorWarnAtFull": 10.0,
       "gap": 3.0,
-      "damage": 60.0
+      "damage": 42.0
     },
     "boogie_jab": {
       "speed": 1.5,
       "reach": 3.8,
       "arc": 50.0,
-      "damage": 30.0
+      "damage": 22.0
     }
   }
 }

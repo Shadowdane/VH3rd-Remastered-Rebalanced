@@ -7,8 +7,8 @@
         "itemStack": {
           "item": "the_vault:chromatic_iron_ingot"
         },
-        "minAmount": 64,
-        "maxAmount": 128,
+        "minAmount": 96,
+        "maxAmount": 192,
         "minLevel": 20,
         "maxLevel": 39,
         "minGreedTier": 0
@@ -19,8 +19,8 @@
         "itemStack": {
           "item": "the_vault:chromatic_iron_ingot"
         },
-        "minAmount": 128,
-        "maxAmount": 512,
+        "minAmount": 192,
+        "maxAmount": 768,
         "minLevel": 40,
         "maxLevel": -1,
         "minGreedTier": 0
@@ -79,8 +79,8 @@
         "itemStack": {
           "item": "the_vault:chromatic_iron_ingot"
         },
-        "minAmount": 32,
-        "maxAmount": 64,
+        "minAmount": 48,
+        "maxAmount": 96,
         "minLevel": 0,
         "maxLevel": 19,
         "minGreedTier": 0
@@ -749,8 +749,8 @@
         "itemStack": {
           "item": "the_vault:mod_box"
         },
-        "minAmount": 1,
-        "maxAmount": 2,
+        "minAmount": 3,
+        "maxAmount": 5,
         "minLevel": 10,
         "maxLevel": -1,
         "minGreedTier": 0
@@ -797,8 +797,8 @@
         "itemStack": {
           "item": "the_vault:gemstone"
         },
-        "minAmount": 1,
-        "maxAmount": 2,
+        "minAmount": 2,
+        "maxAmount": 6,
         "minLevel": 0,
         "maxLevel": -1,
         "minGreedTier": 0
@@ -809,10 +809,22 @@
         "itemStack": {
           "item": "the_vault:chromatic_steel_ingot"
         },
-        "minAmount": 8,
-        "maxAmount": 32,
+        "minAmount": 12,
+        "maxAmount": 48,
         "minLevel": 20,
         "maxLevel": 64,
+        "minGreedTier": 0
+      },
+      {
+        "type": "item",
+        "weight": 360,
+        "itemStack": {
+          "item": "the_vault:jewel_pouch"
+        },
+        "minAmount": 1,
+        "maxAmount": 5,
+        "minLevel": 20,
+        "maxLevel": -1,
         "minGreedTier": 0
       },
       {
@@ -846,7 +858,7 @@
           "item": "the_vault:mystery_egg"
         },
         "minAmount": 1,
-        "maxAmount": 2,
+        "maxAmount": 5,
         "minLevel": 0,
         "maxLevel": -1,
         "minGreedTier": 0
@@ -1581,8 +1593,8 @@
         "itemStack": {
           "item": "the_vault:black_chromatic_steel_ingot"
         },
-        "minAmount": 2,
-        "maxAmount": 4,
+        "minAmount": 3,
+        "maxAmount": 7,
         "minLevel": 50,
         "maxLevel": 85,
         "minGreedTier": 0
