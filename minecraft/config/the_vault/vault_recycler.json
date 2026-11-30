@@ -99,8 +99,8 @@
                 "stack": {
                     "item": "the_vault:silver_scrap"
                 },
-                "minCount": 7,
-                "maxCount": 14
+                "minCount": 12,
+                "maxCount": 20
             },
             "extraOutput1": {
                 "conditionalOutputs": {},
