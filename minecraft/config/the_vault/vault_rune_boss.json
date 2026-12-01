@@ -1,6 +1,6 @@
 {
   "minimumFury": 10,
-  "healthPercentPerFury": 1.5,
+  "healthPercentPerFury": 2.0,
   "damagePercentPerFury": 2.25,
   "sealedRunesAddFury": true,
   "healthPercentPerExtraPlayer": 75.0,
