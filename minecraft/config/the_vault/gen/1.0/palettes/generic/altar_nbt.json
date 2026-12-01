@@ -172,32 +172,32 @@
           "timePool": {
             "FRAGGED": {
               "type": "uniform",
-              "min": 3000,
-              "max": 6000
-            },
-            "IMPOSSIBLE": {
-              "type": "uniform",
               "min": 6000,
               "max": 9000
             },
-            "HARD": {
+            "IMPOSSIBLE": {
               "type": "uniform",
               "min": 9000,
               "max": 12000
             },
-            "NORMAL": {
+            "HARD": {
               "type": "uniform",
               "min": 12000,
               "max": 15000
             },
-            "EASY": {
+            "NORMAL": {
               "type": "uniform",
               "min": 15000,
               "max": 18000
             },
-            "PIECE_OF_CAKE": {
+            "EASY": {
               "type": "uniform",
               "min": 18000,
+              "max": 24000
+            },
+            "PIECE_OF_CAKE": {
+              "type": "uniform",
+              "min": 24000,
               "max": 30000
             }
           },

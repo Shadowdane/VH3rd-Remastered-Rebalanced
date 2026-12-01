@@ -4,9 +4,9 @@
             {
                 "level": 0,
                 "type": "chaos",
-                "minTasks": 9,
-                "maxTasks": 14,
-                "ticksPerTask": 3600,
+                "minTasks": 7,
+                "maxTasks": 12,
+                "ticksPerTask": 6000,
                 "mysteryChance": 0.0,
                 "noRepeatWithin": 3,
                 "renderer": {
@@ -610,9 +610,9 @@
             {
                 "level": 20,
                 "type": "chaos",
-                "minTasks": 9,
-                "maxTasks": 14,
-                "ticksPerTask": 3600,
+                "minTasks": 7,
+                "maxTasks": 12,
+                "ticksPerTask": 6000,
                 "mysteryChance": 0.0,
                 "noRepeatWithin": 3,
                 "renderer": {
@@ -1216,9 +1216,9 @@
             {
                 "level": 40,
                 "type": "chaos",
-                "minTasks": 9,
-                "maxTasks": 14,
-                "ticksPerTask": 3600,
+                "minTasks": 7,
+                "maxTasks": 12,
+                "ticksPerTask": 6000,
                 "mysteryChance": 0.0,
                 "noRepeatWithin": 3,
                 "renderer": {
