@@ -6,14 +6,14 @@
   "healthPercentPerExtraPlayer": 75.0,
   "referenceAttackDamage": 37.0,
   "fullScalingFury": 100.0,
-  "arenaRadius": 14.5,
-  "curtainDamagePercentPerSecond": 15.0,
+  "arenaRadius": 18.5,
+  "curtainDamagePercentPerSecond": 2.5,
   "mechanicArmourSharePercent": 50.0,
   "firstAttackTicks": 80,
   "rangedFalloff": {
     "fullDamageUpToBlocks": 3.0,
     "lowestDamageFromBlocks": 12.0,
-    "maxReductionPercent": 70.0
+    "maxReductionPercent": 80.0
   },
   "dodgeRule": {
     "walkBlocksPerSecond": 4.3,
@@ -234,7 +234,7 @@
       "waveLead": 10.0,
       "waveSpeed": 0.4,
       "waveHeight": 0.55,
-      "damage": 58.0,
+      "damage": 54.0,
       "waveDamage": 26.0
     },
     "golem_throw": {
