@@ -12,7 +12,7 @@
     "reference": "the_vault:vault/rooms/omega_rooms"
   },
   {
-    "weight": 5,
+    "weight": 18,
     "value": {
       "template": "the_vault:vault/rooms/omega/cozy1",
       "palettes": [

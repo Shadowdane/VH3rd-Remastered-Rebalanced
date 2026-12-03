@@ -76,7 +76,7 @@
           "weight": 20,
           "pool": [
             {
-              "weight": 29,
+              "weight": 20,
               "item": {
                 "id": "minecraft:air",
                 "count": {

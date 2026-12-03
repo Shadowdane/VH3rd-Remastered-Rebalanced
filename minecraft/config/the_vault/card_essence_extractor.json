@@ -19,24 +19,24 @@
     "3": {
       "extractTickTime": 10,
       "essencePerCard": {
-        "min": 32,
-        "max": 32
+        "min": 40,
+        "max": 40
       },
       "essencePerUpgrade": 120
     },
     "4": {
       "extractTickTime": 10,
       "essencePerCard": {
-        "min": 96,
-        "max": 96
+        "min": 136,
+        "max": 136
       },
       "essencePerUpgrade": 320
     },
     "5": {
       "extractTickTime": 10,
       "essencePerCard": {
-        "min": 256,
-        "max": 256
+        "min": 392,
+        "max": 392
       },
       "essencePerUpgrade": 640
     }
