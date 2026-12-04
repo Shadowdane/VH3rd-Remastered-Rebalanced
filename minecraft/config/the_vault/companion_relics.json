@@ -327,70 +327,70 @@
     },
     "relicChances": {
         "the_vault:wooden_chest": {
-            "COMMON": 0.002,
-            "RARE": 0.004,
-            "EPIC": 0.010,
-            "OMEGA": 0.02
+            "COMMON": 0.005,
+            "RARE": 0.01,
+            "EPIC": 0.025,
+            "OMEGA": 0.05
         },
         "the_vault:gilded_chest": {
-            "COMMON": 0.004,
-            "RARE": 0.010,
-            "EPIC": 0.02,
-            "OMEGA": 0.04
+            "COMMON": 0.0075,
+            "RARE": 0.025,
+            "EPIC": 0.05,
+            "OMEGA": 0.075
         },
         "the_vault:living_chest": {
-            "COMMON": 0.004,
-            "RARE": 0.010,
-            "EPIC": 0.02,
-            "OMEGA": 0.04
+            "COMMON": 0.0075,
+            "RARE": 0.025,
+            "EPIC": 0.05,
+            "OMEGA": 0.075
         },
         "the_vault:ornate_chest": {
-            "COMMON": 0.004,
-            "RARE": 0.010,
-            "EPIC": 0.02,
-            "OMEGA": 0.04
+            "COMMON": 0.0075,
+            "RARE": 0.025,
+            "EPIC": 0.05,
+            "OMEGA": 0.075
         },
         "the_vault:ornate_strongbox": {
-            "COMMON": 0.01,
-            "RARE": 0.02,
-            "EPIC": 0.04,
-            "OMEGA": 0.06
+            "COMMON": 0.02,
+            "RARE": 0.04,
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:gilded_strongbox": {
-            "COMMON": 0.01,
-            "RARE": 0.02,
-            "EPIC": 0.04,
-            "OMEGA": 0.06
+            "COMMON": 0.02,
+            "RARE": 0.04,
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:living_strongbox": {
-            "COMMON": 0.01,
-            "RARE": 0.02,
-            "EPIC": 0.04,
-            "OMEGA": 0.06
+            "COMMON": 0.02,
+            "RARE": 0.04,
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:ornate_barrel": {
-            "COMMON": 0.01,
-            "RARE": 0.02,
-            "EPIC": 0.04,
-            "OMEGA": 0.06
+            "COMMON": 0.02,
+            "RARE": 0.04,
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:gilded_barrel": {
-            "COMMON": 0.01,
-            "RARE": 0.02,
-            "EPIC": 0.04,
-            "OMEGA": 0.06
+            "COMMON": 0.02,
+            "RARE": 0.04,
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:living_barrel": {
-            "COMMON": 0.01,
-            "RARE": 0.02,
-            "EPIC": 0.04,
-            "OMEGA": 0.06
+            "COMMON": 0.02,
+            "RARE": 0.04,
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:wooden_barrel": {
-            "COMMON": 0.01,
-            "RARE": 0.02,
-            "EPIC": 0.04,
-            "OMEGA": 0.06
+            "COMMON": 0.02,
+            "RARE": 0.04,
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:treasure_sand": {
             "OMEGA": 0.0005
@@ -398,70 +398,70 @@
     },
     "particleChances": {
         "the_vault:wooden_chest": {
-            "COMMON": 0.005,
-            "RARE": 0.01,
-            "EPIC": 0.02,
-            "OMEGA": 0.04
+            "COMMON": 0.0075,
+            "RARE": 0.025,
+            "EPIC": 0.05,
+            "OMEGA": 0.075
         },
         "the_vault:gilded_chest": {
-            "COMMON": 0.01,
+            "COMMON": 0.02,
             "RARE": 0.04,
-            "EPIC": 0.06,
-            "OMEGA": 0.08
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:living_chest": {
-            "COMMON": 0.005,
-            "RARE": 0.02,
-            "EPIC": 0.04,
-            "OMEGA": 0.08
+            "COMMON": 0.02,
+            "RARE": 0.04,
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:ornate_chest": {
-            "COMMON": 0.005,
-            "RARE": 0.02,
-            "EPIC": 0.04,
-            "OMEGA": 0.08
+            "COMMON": 0.02,
+            "RARE": 0.04,
+            "EPIC": 0.08,
+            "OMEGA": 0.1
         },
         "the_vault:ornate_strongbox": {
-            "COMMON": 0.025,
-            "RARE": 0.10,
-            "EPIC": 0.14,
+            "COMMON": 0.10,
+            "RARE": 0.15,
+            "EPIC": 0.175,
             "OMEGA": 0.2
         },
         "the_vault:gilded_strongbox": {
-            "COMMON": 0.025,
-            "RARE": 0.10,
-            "EPIC": 0.14,
+            "COMMON": 0.10,
+            "RARE": 0.15,
+            "EPIC": 0.175,
             "OMEGA": 0.2
         },
         "the_vault:living_strongbox": {
-            "COMMON": 0.025,
-            "RARE": 0.10,
-            "EPIC": 0.14,
+            "COMMON": 0.10,
+            "RARE": 0.15,
+            "EPIC": 0.175,
             "OMEGA": 0.2
         },
         "the_vault:ornate_barrel": {
-            "COMMON": 0.0025,
-            "RARE": 0.01,
-            "EPIC": 0.02,
-            "OMEGA": 0.04
+            "COMMON": 0.10,
+            "RARE": 0.15,
+            "EPIC": 0.175,
+            "OMEGA": 0.2
         },
         "the_vault:gilded_barrel": {
-            "COMMON": 0.0025,
-            "RARE": 0.01,
-            "EPIC": 0.02,
-            "OMEGA": 0.04
+            "COMMON": 0.10,
+            "RARE": 0.15,
+            "EPIC": 0.175,
+            "OMEGA": 0.2
         },
         "the_vault:living_barrel": {
-            "COMMON": 0.0025,
-            "RARE": 0.01,
-            "EPIC": 0.02,
-            "OMEGA": 0.04
+            "COMMON": 0.10,
+            "RARE": 0.15,
+            "EPIC": 0.175,
+            "OMEGA": 0.2
         },
         "the_vault:wooden_barrel": {
-            "COMMON": 0.0025,
-            "RARE": 0.01,
-            "EPIC": 0.02,
-            "OMEGA": 0.04
+            "COMMON": 0.10,
+            "RARE": 0.15,
+            "EPIC": 0.175,
+            "OMEGA": 0.2
         }
     },
     "ancientRelicChances": {
