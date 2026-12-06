@@ -2076,6 +2076,18 @@
         "maxLevel": -1,
         "minGreedTier": 0
       },
+	  {
+        "type": "item",
+        "weight": 360,
+        "itemStack": {
+          "item": "the_vault:capstone_companion_hunt"
+        },
+        "minAmount": 1,
+        "maxAmount": 1,
+        "minLevel": 50,
+        "maxLevel": -1,
+        "minGreedTier": 0
+      },	  
       {
         "type": "item",
         "weight": 360,

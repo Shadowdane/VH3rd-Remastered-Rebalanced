@@ -877,8 +877,8 @@
               "item": "the_vault:capstone_companion_hunt"
             },
             "CURRENCY": "the_vault:vault_gold",
-            "MIN_COST": 48,
-            "MAX_COST": 80
+            "MIN_COST": 32,
+            "MAX_COST": 64
           },
           "weight": 10
         },
@@ -1502,8 +1502,8 @@
               "item": "the_vault:capstone_companion_hunt"
             },
             "CURRENCY": "the_vault:vault_gold",
-            "MIN_COST": 64,
-            "MAX_COST": 96
+            "MIN_COST": 36,
+            "MAX_COST": 72
           },
           "weight": 10
         }
