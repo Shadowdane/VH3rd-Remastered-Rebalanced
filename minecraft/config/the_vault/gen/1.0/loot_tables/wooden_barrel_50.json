@@ -11,46 +11,57 @@
           "weight": 80,
           "pool": [
             {
-              "weight": 10,
+              "weight": 30,
               "item": {
                 "id": "the_vault:chromatic_iron_ingot",
                 "count": {
                   "type": "uniform",
-                  "min": 9,
-                  "max": 18
+                  "min": 10,
+                  "max": 20
                 }
               }
             },
             {
-              "weight": 9,
+              "weight": 27,
               "item": {
                 "id": "the_vault:carbon_nugget",
                 "count": {
                   "type": "uniform",
-                  "min": 9,
-                  "max": 18
+                  "min": 18,
+                  "max": 30
                 }
               }
             },
             {
-              "weight": 8,
+              "weight": 24,
               "item": {
                 "id": "the_vault:vault_plating",
                 "count": {
                   "type": "uniform",
-                  "min": 9,
-                  "max": 18
+                  "min": 16,
+                  "max": 24
                 }
               }
             },
             {
-              "weight": 7,
+              "weight": 21,
               "item": {
                 "id": "the_vault:mod_box",
                 "count": {
                   "type": "uniform",
                   "min": 1,
                   "max": 1
+                }
+              }
+            },
+            {
+              "weight": 1,
+              "item": {
+                "id": "the_vault:wooden_chest_scroll",
+                "count": {
+                  "type": "uniform",
+                  "min": 1,
+                  "max": 2
                 }
               }
             }
@@ -60,46 +71,35 @@
           "weight": 20,
           "pool": [
             {
-              "weight": 10,
+              "weight": 9,
               "item": {
                 "id": "the_vault:vault_catalyst_fragment",
                 "count": {
                   "type": "uniform",
-                  "min": 10,
-                  "max": 20
+                  "min": 6,
+                  "max": 10
                 }
               }
             },
             {
-              "weight": 9,
+              "weight": 10,
               "item": {
                 "id": "the_vault:silver_scrap",
                 "count": {
                   "type": "uniform",
-                  "min": 10,
-                  "max": 20
+                  "min": 12,
+                  "max": 18
                 }
               }
             },
             {
-              "weight": 7,
+              "weight": 12,
               "item": {
                 "id": "the_vault:mod_box",
                 "count": {
                   "type": "uniform",
                   "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 8,
-              "item": {
-                "id": "the_vault:wooden_chest_scroll",
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
+                  "max": 2
                 }
               }
             }
@@ -109,24 +109,24 @@
           "weight": 8,
           "pool": [
             {
-              "weight": 8,
+              "weight": 30,
               "item": {
                 "id": "the_vault:vault_essence",
                 "count": {
                   "type": "uniform",
-                  "min": 11,
-                  "max": 22
+                  "min": 7,
+                  "max": 11
                 }
               }
             },
             {
-              "weight": 7,
+              "weight": 29,
               "item": {
                 "id": "the_vault:mod_box",
                 "count": {
                   "type": "uniform",
-                  "min": 1,
-                  "max": 1
+                  "min": 2,
+                  "max": 2
                 }
               }
             }
@@ -136,24 +136,35 @@
           "weight": 2,
           "pool": [
             {
-              "weight": 7,
+              "weight": 1,
               "item": {
-                "id": "the_vault:mod_box",
+                "id": "the_vault:black_chromatic_steel_ingot",
                 "count": {
                   "type": "uniform",
-                  "min": 1,
-                  "max": 2
+                  "min": 2,
+                  "max": 4
                 }
               }
             },
             {
-              "weight": 14,
+              "weight": 15,
+              "item": {
+                "id": "the_vault:mod_box",
+                "count": {
+                  "type": "uniform",
+                  "min": 2,
+                  "max": 3
+                }
+              }
+            },
+            {
+              "weight": 22,
               "item": {
                 "id": "the_vault:chromatic_steel_ingot",
                 "count": {
                   "type": "uniform",
-                  "min": 5,
-                  "max": 9
+                  "min": 6,
+                  "max": 10
                 }
               }
             }

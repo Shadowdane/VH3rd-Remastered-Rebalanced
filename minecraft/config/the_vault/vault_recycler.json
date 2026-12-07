@@ -2,11 +2,11 @@
     "processingTickTime": 20,
     "greedCoinsPerEtchingTier": 0.5,
     "additionalOutputRarityChances": {
-        "SCRAPPY": 0.01,
-        "COMMON": 0.1,
-        "RARE": 0.25,
-        "EPIC": 0.5,
-        "OMEGA": 0.8
+        "SCRAPPY": 0.05,
+        "COMMON": 0.30,
+        "RARE": 0.50,
+        "EPIC": 0.70,
+        "OMEGA": 0.90
     },
     "recyclingOutput": {
         "the_vault:augment": {
@@ -44,7 +44,7 @@
                     "item": "the_vault:inscription_piece"
                 },
                 "minCount": 3,
-                "maxCount": 6
+                "maxCount": 7
             },
             "extraOutput1": {
                 "conditionalOutputs": {},
@@ -72,7 +72,7 @@
                     "item": "the_vault:vault_scrap"
                 },
                 "minCount": 7,
-                "maxCount": 12
+                "maxCount": 14
             },
             "extraOutput1": {
                 "conditionalOutputs": {},
@@ -85,12 +85,12 @@
             },
             "extraOutput2": {
                 "conditionalOutputs": {},
-                "chance": 0.0,
+                "chance": 0.05,
                 "stack": {
-                    "item": "the_vault:faceted_focus"
+                    "item": "the_vault:vault_scrap"
                 },
-                "minCount": 1,
-                "maxCount": 1
+                "minCount": 10,
+                "maxCount": 20
             }
         },
         "the_vault:jewel": {
@@ -99,8 +99,8 @@
                 "stack": {
                     "item": "the_vault:silver_scrap"
                 },
-                "minCount": 7,
-                "maxCount": 12
+                "minCount": 12,
+                "maxCount": 20
             },
             "extraOutput1": {
                 "conditionalOutputs": {},
@@ -117,8 +117,8 @@
                 "stack": {
                     "item": "minecraft:air"
                 },
-                "minCount": 0,
-                "maxCount": 0
+                "minCount": 1,
+                "maxCount": 1
             }
         },
         "the_vault:trinket": {
@@ -137,7 +137,7 @@
                     "item": "minecraft:air"
                 },
                 "minCount": 1,
-                "maxCount": 3
+                "maxCount": 1
             },
             "extraOutput2": {
                 "conditionalOutputs": {},
@@ -156,7 +156,7 @@
                     "item": "the_vault:vault_scrap"
                 },
                 "minCount": 7,
-                "maxCount": 12
+                "maxCount": 14
             },
             "extraOutput1": {
                 "conditionalOutputs": [
@@ -167,7 +167,7 @@
                             "isLegendary": true
                         },
                         {
-                            "chance": 1,
+                            "chance": 1.0,
                             "stack": {
                                 "item": "the_vault:faceted_focus"
                             },
@@ -184,29 +184,13 @@
                 "maxCount": 1
             },
             "extraOutput2": {
-                "conditionalOutputs": [
-                    [
-                        {
-                            "rarity": "OMEGA",
-                            "isCrafted": null,
-                            "isLegendary": null
-                        },
-                        {
-                            "chance": 0.75,
-                            "stack": {
-                                "item": "the_vault:faceted_focus"
-                            },
-                            "minCount": 1,
-                            "maxCount": 1
-                        }
-                    ]
-                ],
-                "chance": 0.25,
+                "conditionalOutputs": {},
+                "chance": 0.05,
                 "stack": {
-                    "item": "the_vault:faceted_focus"
+                    "item": "the_vault:vault_scrap"
                 },
-                "minCount": 1,
-                "maxCount": 1
+                "minCount": 10,
+                "maxCount": 20
             }
         },
         "the_vault:vault_catalyst_infused": {
@@ -244,7 +228,7 @@
                     "item": "the_vault:vault_scrap"
                 },
                 "minCount": 7,
-                "maxCount": 12
+                "maxCount": 14
             },
             "extraOutput1": {
                 "conditionalOutputs": [
@@ -255,7 +239,7 @@
                             "isLegendary": true
                         },
                         {
-                            "chance": 1,
+                            "chance": 1.0,
                             "stack": {
                                 "item": "the_vault:faceted_focus"
                             },
@@ -272,29 +256,13 @@
                 "maxCount": 1
             },
             "extraOutput2": {
-                "conditionalOutputs": [
-                    [
-                        {
-                            "rarity": "OMEGA",
-                            "isCrafted": null,
-                            "isLegendary": null
-                        },
-                        {
-                            "chance": 0.75,
-                            "stack": {
-                                "item": "the_vault:faceted_focus"
-                            },
-                            "minCount": 1,
-                            "maxCount": 1
-                        }
-                    ]
-                ],
-                "chance": 0.25,
+                "conditionalOutputs": {},
+                "chance": 0.05,
                 "stack": {
-                    "item": "the_vault:faceted_focus"
+                    "item": "the_vault:vault_scrap"
                 },
-                "minCount": 1,
-                "maxCount": 1
+                "minCount": 10,
+                "maxCount": 20
             }
         }
     }

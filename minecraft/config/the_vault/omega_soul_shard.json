@@ -881,7 +881,7 @@
                         "minPrice": 1000,
                         "maxPrice": 1600
                     },
-                    "weight": 16
+                    "weight": 24
                 },
                 {
                     "value": {
@@ -1352,7 +1352,7 @@
                         "minPrice": 1000,
                         "maxPrice": 1600
                     },
-                    "weight": 16
+                    "weight": 24
                 },
                 {
                     "value": {
