@@ -28,7 +28,7 @@
           "level": 50,
           "probability": 1.0,
           "success": {
-            "the_vault:gilded_chest{LootTable:\"the_vault:gilded_chest_lvl50\"}": 19,
+            "the_vault:gilded_chest{LootTable:\"the_vault:gilded_chest_lvl50\"}": 15,
             "the_vault:gilded_strongbox{LootTable:\"the_vault:gilded_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -39,7 +39,7 @@
           "level": 65,
           "probability": 1.0,
           "success": {
-            "the_vault:gilded_chest{LootTable:\"the_vault:gilded_chest_lvl50\"}": 14,
+            "the_vault:gilded_chest{LootTable:\"the_vault:gilded_chest_lvl50\"}": 12,
             "the_vault:gilded_strongbox{LootTable:\"the_vault:gilded_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -50,7 +50,7 @@
           "level": 80,
           "probability": 1.0,
           "success": {
-            "the_vault:gilded_chest{LootTable:\"the_vault:gilded_chest_lvl50\"}": 10,
+            "the_vault:gilded_chest{LootTable:\"the_vault:gilded_chest_lvl50\"}": 9,
             "the_vault:gilded_strongbox{LootTable:\"the_vault:gilded_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -61,7 +61,7 @@
           "level": 100,
           "probability": 1.0,
           "success": {
-            "the_vault:gilded_chest{LootTable:\"the_vault:gilded_chest_lvl50\"}": 7,
+            "the_vault:gilded_chest{LootTable:\"the_vault:gilded_chest_lvl50\"}": 6,
             "the_vault:gilded_strongbox{LootTable:\"the_vault:gilded_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -98,7 +98,7 @@
           "level": 50,
           "probability": 1.0,
           "success": {
-            "the_vault:gilded_chest[waterlogged=true]{LootTable:\"the_vault:gilded_chest_lvl50\"}": 19,
+            "the_vault:gilded_chest[waterlogged=true]{LootTable:\"the_vault:gilded_chest_lvl50\"}": 15,
             "the_vault:gilded_strongbox[waterlogged=true]{LootTable:\"the_vault:gilded_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -109,7 +109,7 @@
           "level": 65,
           "probability": 1.0,
           "success": {
-            "the_vault:gilded_chest[waterlogged=true]{LootTable:\"the_vault:gilded_chest_lvl50\"}": 14,
+            "the_vault:gilded_chest[waterlogged=true]{LootTable:\"the_vault:gilded_chest_lvl50\"}": 12,
             "the_vault:gilded_strongbox[waterlogged=true]{LootTable:\"the_vault:gilded_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -120,7 +120,7 @@
           "level": 80,
           "probability": 1.0,
           "success": {
-            "the_vault:gilded_chest[waterlogged=true]{LootTable:\"the_vault:gilded_chest_lvl50\"}": 10,
+            "the_vault:gilded_chest[waterlogged=true]{LootTable:\"the_vault:gilded_chest_lvl50\"}": 9,
             "the_vault:gilded_strongbox[waterlogged=true]{LootTable:\"the_vault:gilded_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -131,7 +131,7 @@
           "level": 100,
           "probability": 1.0,
           "success": {
-            "the_vault:gilded_chest[waterlogged=true]{LootTable:\"the_vault:gilded_chest_lvl50\"}": 7,
+            "the_vault:gilded_chest[waterlogged=true]{LootTable:\"the_vault:gilded_chest_lvl50\"}": 6,
             "the_vault:gilded_strongbox[waterlogged=true]{LootTable:\"the_vault:gilded_strongbox_lvl50\"}": 1
           },
           "failure": {

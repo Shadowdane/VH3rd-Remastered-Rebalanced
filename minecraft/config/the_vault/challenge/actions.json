@@ -40,6 +40,26 @@
       "color1": "0xFF00FFFF",
       "color2": "0xFF6600FF"
     },
+    "opportunistic_focus": {
+      "type": "floating_item_reward",
+      "textColor": "0xFFffb400",
+      "item": {
+        "id": "the_vault:opportunistic_focus",
+        "count": 1
+      },
+      "color1": "0xFFffc600",
+      "color2": "0xFF00b8ff"
+    },
+    "opportunistic_focus_big": {
+      "type": "floating_item_reward",
+      "textColor": "0xFFffb400",
+      "item": {
+        "id": "the_vault:opportunistic_focus",
+        "count": 2
+      },
+      "color1": "0xFFffc600",
+      "color2": "0xFF00b8ff"
+    },
     "pyretic_focus": {
       "type": "floating_item_reward",
       "textColor": "0xFFffb400",
@@ -1443,6 +1463,10 @@
               "weight": 60
             },
             {
+              "value": "opportunistic_focus",
+              "weight": 60
+            },
+            {
               "value": "empowered_chaotic_focus",
               "weight": 60
             },
@@ -1837,19 +1861,19 @@
             },
             {
               "value": "jewel_pouch",
-              "weight": 70
+              "weight": 80
             },
             {
               "value": "cryonic_focus",
-              "weight": 10
+              "weight": 30
             },
             {
               "value": "pyretic_focus",
-              "weight": 10
+              "weight": 30
             },
             {
               "value": "echo_gem_big",
-              "weight": 26
+              "weight": 60
             },
             {
               "value": "iskallibur",
@@ -1894,19 +1918,23 @@
             },
             {
               "value": "jewel_pouch",
-              "weight": 70
+              "weight": 80
+            },
+            {
+              "value": "opportunistic_focus_big",
+              "weight": 40
             },
             {
               "value": "cryonic_focus",
-              "weight": 10
+              "weight": 30
             },
             {
               "value": "pyretic_focus",
-              "weight": 10
+              "weight": 30
             },
             {
               "value": "echo_gem_big",
-              "weight": 26
+              "weight": 60
             },
             {
               "value": "iskallibur",
