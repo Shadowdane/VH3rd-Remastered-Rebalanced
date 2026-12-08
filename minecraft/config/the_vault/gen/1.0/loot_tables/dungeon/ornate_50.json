@@ -137,7 +137,7 @@
               }
             },
             {
-              "weight": 160,
+              "weight": 175,
               "item": {
                 "id": "the_vault:waning_focus",
                 "count": {
@@ -148,7 +148,7 @@
               }
             },
             {
-              "weight": 160,
+              "weight": 175,
               "item": {
                 "id": "the_vault:waxing_focus",
                 "count": {
@@ -159,7 +159,7 @@
               }
             },
             {
-              "weight": 80,
+              "weight": 70,
               "item": {
                 "id": "the_vault:fundamental_focus",
                 "count": {
@@ -170,7 +170,7 @@
               }
             },
             {
-              "weight": 40,
+              "weight": 35,
               "item": {
                 "id": "the_vault:opportunistic_focus",
                 "count": {
@@ -181,7 +181,7 @@
               }
             },
             {
-              "weight": 10,
+              "weight": 8,
               "item": {
                 "id": "the_vault:vault_necklace",
                 "count": {

@@ -58,7 +58,7 @@
           "level": 50,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 19,
+            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 15,
             "the_vault:living_strongbox{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -69,7 +69,7 @@
           "level": 60,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 19,
+            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 12,
             "the_vault:living_strongbox{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -80,7 +80,7 @@
           "level": 70,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 14,
+            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 10,
             "the_vault:living_strongbox{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -91,7 +91,7 @@
           "level": 80,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 10,
+            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 9,
             "the_vault:living_strongbox{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -102,7 +102,7 @@
           "level": 100,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 7,
+            "the_vault:living_chest{LootTable:\"the_vault:living_chest_lvl40\"}": 6,
             "the_vault:living_strongbox{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -169,7 +169,7 @@
           "level": 50,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 19,
+            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 15,
             "the_vault:living_strongbox[waterlogged=true]{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -180,7 +180,7 @@
           "level": 60,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 19,
+            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 12,
             "the_vault:living_strongbox[waterlogged=true]{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -191,7 +191,7 @@
           "level": 70,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 14,
+            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 10,
             "the_vault:living_strongbox[waterlogged=true]{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -202,7 +202,7 @@
           "level": 80,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 10,
+            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 9,
             "the_vault:living_strongbox[waterlogged=true]{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
@@ -213,7 +213,7 @@
           "level": 100,
           "probability": 1.0,
           "success": {
-            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 7,
+            "the_vault:living_chest[waterlogged=true]{LootTable:\"the_vault:living_chest_lvl40\"}": 6,
             "the_vault:living_strongbox[waterlogged=true]{LootTable:\"the_vault:living_strongbox_lvl50\"}": 1
           },
           "failure": {
