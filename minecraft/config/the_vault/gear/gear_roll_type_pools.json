@@ -401,15 +401,19 @@
         "rollTypeOutcomes": [
           {
             "value": "Common",
-            "weight": 64
+            "weight": 32
           },
           {
             "value": "Rare",
-            "weight": 32
+            "weight": 24
           },
           {
             "value": "Epic",
             "weight": 16
+          },
+          {
+            "value": "Omega",
+            "weight": 1
           }
         ]
       }

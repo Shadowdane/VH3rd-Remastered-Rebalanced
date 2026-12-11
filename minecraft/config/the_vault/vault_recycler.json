@@ -1,11 +1,14 @@
 {
     "processingTickTime": 20,
+    "poweredProcessingTickTime": 2,
+    "energyPerRecycle": 100,
     "greedCoinsPerEtchingTier": 0.5,
     "additionalOutputRarityChances": {
         "SCRAPPY": 0.05,
         "COMMON": 0.30,
         "RARE": 0.50,
         "EPIC": 0.70,
+        "CHAOTIC": 0.80,
         "OMEGA": 0.90
     },
     "recyclingOutput": {

@@ -1,5 +1,5 @@
 {
-  "dropChance": 0.25,
+  "dropChance": 0.30,
   "pieceDropChance": 0.5,
   "drops": {
     "the_vault:classic_vault_ice": {

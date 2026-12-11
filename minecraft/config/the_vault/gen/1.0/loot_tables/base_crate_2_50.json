@@ -388,7 +388,7 @@
           "weight": 1,
           "pool": [
             {
-              "weight": 1,
+              "weight": 10,
               "item": {
                 "id": "the_vault:waning_focus",
                 "count": {
@@ -399,7 +399,7 @@
               }
             },
             {
-              "weight": 1,
+              "weight": 10,
               "item": {
                 "id": "the_vault:waxing_focus",
                 "count": {
@@ -410,13 +410,24 @@
               }
             },
             {
-              "weight": 3,
+              "weight": 1,
               "item": {
                 "id": "the_vault:chaotic_focus",
                 "count": {
                   "type": "uniform",
                   "min": 1,
-                  "max": 3
+                  "max": 1
+                }
+              }
+            },
+            {
+              "weight": 15,
+              "item": {
+                "id": "minecraft:air",
+                "count": {
+                  "type": "uniform",
+                  "min": 1,
+                  "max": 1
                 }
               }
             }
@@ -463,8 +474,8 @@
     {
       "roll": {
         "type": "uniform",
-        "min": 3,
-        "max": 3
+        "min": 2,
+        "max": 2
       },
       "pool": [
         {
@@ -482,7 +493,7 @@
               }
             },
             {
-              "weight": 20,
+              "weight": 32,
               "item": {
                 "id": "minecraft:air",
                 "count": {
@@ -778,77 +789,18 @@
           "weight": 1,
           "pool": [
             {
-              "weight": 36,
+              "weight": 27,
               "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:stat_pack"
-                },
+                "id": "the_vault:card_juice",
                 "count": {
                   "type": "uniform",
                   "min": 1,
-                  "max": 1
+                  "max": 2
                 }
               }
             },
             {
-              "weight": 4,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:arcane_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 1,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:mega_arcane_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 2,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:mega_stat_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 18,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:mix_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 2,
+              "weight": 9,
               "item": {
                 "id": "the_vault:booster_pack",
                 "nbt": {
@@ -862,39 +814,11 @@
               }
             },
             {
-              "weight": 10,
+              "weight": 3,
               "item": {
                 "id": "the_vault:booster_pack",
                 "nbt": {
-                  "id": "the_vault:resource_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 16,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:evolution_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 2,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:mega_evolution_pack"
+                  "id": "the_vault:shiny_pack"
                 },
                 "count": {
                   "type": "uniform",

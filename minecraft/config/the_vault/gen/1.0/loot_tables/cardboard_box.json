@@ -33,7 +33,7 @@
               }
             },
             {
-              "weight": 60,
+              "weight": 174,
               "item": {
                 "id": "the_vault:card_juice",
                 "count": {
@@ -44,11 +44,11 @@
               }
             },
             {
-              "weight": 36,
+              "weight": 20,
               "item": {
                 "id": "the_vault:booster_pack",
                 "nbt": {
-                  "id": "the_vault:stat_pack"
+                  "id": "the_vault:shiny_pack"
                 },
                 "count": {
                   "type": "uniform",
@@ -58,123 +58,11 @@
               }
             },
             {
-              "weight": 6,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:arcane_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 2,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:mega_arcane_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 16,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:mega_stat_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 18,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:mix_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 9,
+              "weight": 10,
               "item": {
                 "id": "the_vault:booster_pack",
                 "nbt": {
                   "id": "the_vault:mega_mix_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 12,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:resource_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 6,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:mega_resource_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 16,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:evolution_pack"
-                },
-                "count": {
-                  "type": "uniform",
-                  "min": 1,
-                  "max": 1
-                }
-              }
-            },
-            {
-              "weight": 8,
-              "item": {
-                "id": "the_vault:booster_pack",
-                "nbt": {
-                  "id": "the_vault:mega_evolution_pack"
                 },
                 "count": {
                   "type": "uniform",

@@ -146,7 +146,7 @@
           "weight": 1,
           "pool": [
             {
-              "weight": 3400,
+              "weight": 7000,
               "item": {
                 "id": "minecraft:air",
                 "count": {
@@ -297,7 +297,7 @@
               }
             },
             {
-              "weight": 10,
+              "weight": 8,
               "item": {
                 "id": "the_vault:jewel_pouch",
                 "count": {
@@ -308,7 +308,7 @@
               }
             },
             {
-              "weight": 4,
+              "weight": 2,
               "item": {
                 "id": "the_vault:gem_pog",
                 "count": {
@@ -344,7 +344,7 @@
       },
       "pool": [
         {
-          "weight": 12000,
+          "weight": 14000,
           "item": {
             "id": "minecraft:air",
             "count": {
@@ -903,6 +903,51 @@
                 "id": "the_vault:magnet",
                 "nbt": {
                   "the_vault:gear_unique_pool": "the_vault:quickstone",
+                  "the_vault:gear_roll_type": "Unique"
+                },
+                "count": {
+                  "type": "uniform",
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            },
+            {
+              "weight": 1,
+              "item": {
+                "id": "the_vault:axe",
+                "nbt": {
+                  "the_vault:gear_unique_pool": "the_vault:the_last_torch",
+                  "the_vault:gear_roll_type": "Unique"
+                },
+                "count": {
+                  "type": "uniform",
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            },
+            {
+              "weight": 1,
+              "item": {
+                "id": "the_vault:boots",
+                "nbt": {
+                  "the_vault:gear_unique_pool": "the_vault:hushsteps",
+                  "the_vault:gear_roll_type": "Unique"
+                },
+                "count": {
+                  "type": "uniform",
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            },
+            {
+              "weight": 1,
+              "item": {
+                "id": "the_vault:focus",
+                "nbt": {
+                  "the_vault:gear_unique_pool": "the_vault:shamanic",
                   "the_vault:gear_roll_type": "Unique"
                 },
                 "count": {

@@ -25,27 +25,32 @@
     {
       "name": "Calm",
       "from": 3,
-      "color": "#AAAAAA"
+      "color": "#AAAAAA",
+      "telegraphGapMultiplier": 1.75
     },
     {
       "name": "Riled",
       "from": 15,
-      "color": "#FFFF55"
+      "color": "#FFFF55",
+      "telegraphGapMultiplier": 1.5
     },
     {
       "name": "Enraged",
       "from": 40,
-      "color": "#FFAA00"
+      "color": "#FFAA00",
+      "telegraphGapMultiplier": 1.25
     },
     {
       "name": "Frenzied",
       "from": 80,
-      "color": "#FF5555"
+      "color": "#FF5555",
+      "telegraphGapMultiplier": 1.1
     },
     {
       "name": "APEX",
       "from": 150,
-      "color": "#AA00AA"
+      "color": "#AA00AA",
+      "telegraphGapMultiplier": 1.0
     }
   ],
   "strengths": [
