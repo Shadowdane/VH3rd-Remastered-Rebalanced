@@ -32347,8 +32347,8 @@
             },
             {
                 "NAME": "minecraft:generic.attack_damage",
-                "MIN": 2.0,
-                "MAX": 4.0,
+                "MIN": 1.6,
+                "MAX": 3.1,
                 "OPERATOR": "set",
                 "ROLL_CHANCE": 1.0,
                 "SCALE_PER_LEVEL": 0.1,
@@ -32356,8 +32356,8 @@
                 "LEVELS": [
                     {
                         "MIN_LEVEL": 80,
-                        "MIN": 2.1,
-                        "MAX": 4.6,
+                        "MIN": 1.6,
+                        "MAX": 3.6,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.1,
@@ -32365,8 +32365,8 @@
                     },
                     {
                         "MIN_LEVEL": 90,
-                        "MIN": 2.2,
-                        "MAX": 5.2,
+                        "MIN": 1.7,
+                        "MAX": 4.1,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.1,
@@ -32379,8 +32379,8 @@
                 "LEVELS": [
                     {
                         "MIN_LEVEL": 0,
-                        "MIN": 7312.0,
-                        "MAX": 10968.0,
+                        "MIN": 6215.2,
+                        "MAX": 9322.8,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.067,
@@ -32388,8 +32388,8 @@
                     },
                     {
                         "MIN_LEVEL": 50,
-                        "MIN": 14624.0,
-                        "MAX": 21936.0,
+                        "MIN": 12430.4,
+                        "MAX": 18645.6,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.077,
@@ -32397,8 +32397,8 @@
                     },
                     {
                         "MIN_LEVEL": 80,
-                        "MIN": 25592.0,
-                        "MAX": 36560.0,
+                        "MIN": 21753.2,
+                        "MAX": 31076.0,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.077,
@@ -32406,8 +32406,8 @@
                     },
                     {
                         "MIN_LEVEL": 90,
-                        "MIN": 43872.0,
-                        "MAX": 54840.0,
+                        "MIN": 37291.2,
+                        "MAX": 46614.0,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.077,
@@ -32581,8 +32581,8 @@
             },
             {
                 "NAME": "minecraft:generic.attack_damage",
-                "MIN": 3.0,
-                "MAX": 5.0,
+                "MIN": 2.6,
+                "MAX": 4.4,
                 "OPERATOR": "set",
                 "ROLL_CHANCE": 1.0,
                 "SCALE_PER_LEVEL": 0.1,
@@ -32590,8 +32590,8 @@
                 "LEVELS": [
                     {
                         "MIN_LEVEL": 80,
-                        "MIN": 2.1,
-                        "MAX": 4.6,
+                        "MIN": 1.8,
+                        "MAX": 4.0,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.1,
@@ -32599,8 +32599,8 @@
                     },
                     {
                         "MIN_LEVEL": 90,
-                        "MIN": 2.2,
-                        "MAX": 5.2,
+                        "MIN": 1.9,
+                        "MAX": 4.6,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.1,
@@ -32613,8 +32613,8 @@
                 "LEVELS": [
                     {
                         "MIN_LEVEL": 0,
-                        "MIN": 3656.0,
-                        "MAX": 7312.0,
+                        "MIN": 3473.2,
+                        "MAX": 6946.4,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.067,
@@ -32622,8 +32622,8 @@
                     },
                     {
                         "MIN_LEVEL": 50,
-                        "MIN": 10968.0,
-                        "MAX": 14624.0,
+                        "MIN": 10419.6,
+                        "MAX": 13892.8,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.077,
@@ -32631,8 +32631,8 @@
                     },
                     {
                         "MIN_LEVEL": 80,
-                        "MIN": 18280.0,
-                        "MAX": 25592.0,
+                        "MIN": 17366.0,
+                        "MAX": 24312.4,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.077,
@@ -32640,8 +32640,8 @@
                     },
                     {
                         "MIN_LEVEL": 90,
-                        "MIN": 25592.0,
-                        "MAX": 40216.0,
+                        "MIN": 24312.4,
+                        "MAX": 38205.2,
                         "OPERATOR": "set",
                         "ROLL_CHANCE": 1.0,
                         "SCALE_PER_LEVEL": 0.077,
