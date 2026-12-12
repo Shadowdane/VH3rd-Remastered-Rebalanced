@@ -33,9 +33,23 @@
               }
             },
             {
-              "weight": 174,
+              "weight": 168,
               "item": {
                 "id": "the_vault:card_juice",
+                "count": {
+                  "type": "uniform",
+                  "min": 2,
+                  "max": 4
+                }
+              }
+            },
+            {
+              "weight": 84,
+              "item": {
+                "id": "the_vault:booster_pack",
+                "nbt": {
+                  "id": "the_vault:mega_mix_pack"
+                },
                 "count": {
                   "type": "uniform",
                   "min": 1,
@@ -44,7 +58,7 @@
               }
             },
             {
-              "weight": 20,
+              "weight": 42,
               "item": {
                 "id": "the_vault:booster_pack",
                 "nbt": {
@@ -58,7 +72,7 @@
               }
             },
             {
-              "weight": 10,
+              "weight": 21,
               "item": {
                 "id": "the_vault:booster_pack",
                 "nbt": {

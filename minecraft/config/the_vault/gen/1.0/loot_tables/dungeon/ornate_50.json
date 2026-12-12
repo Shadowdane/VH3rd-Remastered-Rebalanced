@@ -137,7 +137,7 @@
               }
             },
             {
-              "weight": 175,
+              "weight": 158,
               "item": {
                 "id": "the_vault:waning_focus",
                 "count": {
@@ -148,7 +148,7 @@
               }
             },
             {
-              "weight": 175,
+              "weight": 158,
               "item": {
                 "id": "the_vault:waxing_focus",
                 "count": {
@@ -170,7 +170,7 @@
               }
             },
             {
-              "weight": 26,
+              "weight": 35,
               "item": {
                 "id": "the_vault:opportunistic_focus",
                 "count": {
@@ -181,7 +181,7 @@
               }
             },
             {
-              "weight": 10,
+              "weight": 35,
               "item": {
                 "id": "the_vault:chaotic_focus",
                 "count": {

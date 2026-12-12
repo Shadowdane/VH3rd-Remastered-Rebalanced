@@ -98,7 +98,7 @@
           "weight": 8,
           "pool": [
             {
-              "weight": 300,
+              "weight": 324,
               "item": {
                 "id": "the_vault:amplifying_focus",
                 "count": {
@@ -109,7 +109,7 @@
               }
             },
             {
-              "weight": 200,
+              "weight": 216,
               "item": {
                 "id": "the_vault:nullifying_focus",
                 "count": {
@@ -120,7 +120,7 @@
               }
             },
             {
-              "weight": 2,
+              "weight": 3,
               "item": {
                 "id": "the_vault:chaotic_focus",
                 "count": {
@@ -131,7 +131,7 @@
               }
             },
             {
-              "weight": 114,
+              "weight": 124,
               "item": {
                 "id": "the_vault:ornate_chest_scroll",
                 "count": {
