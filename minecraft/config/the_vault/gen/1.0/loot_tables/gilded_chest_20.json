@@ -158,7 +158,7 @@
               }
             },
             {
-              "weight": 110,
+              "weight": 55,
               "item": {
                 "id": "the_vault:jewel_pouch",
                 "count": {
@@ -208,7 +208,7 @@
               }
             },
             {
-              "weight": 8,
+              "weight": 9,
               "item": {
                 "id": "the_vault:trinket",
                 "count": {

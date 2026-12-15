@@ -158,7 +158,7 @@
               }
             },
             {
-              "weight": 94,
+              "weight": 24,
               "item": {
                 "id": "the_vault:jewel_pouch",
                 "count": {
@@ -180,7 +180,7 @@
               }
             },
             {
-              "weight": 384,
+              "weight": 352,
               "item": {
                 "id": "the_vault:dreamstone",
                 "count": {
@@ -191,7 +191,7 @@
               }
             },
             {
-              "weight": 112,
+              "weight": 128,
               "item": {
                 "id": "the_vault:key_piece",
                 "count": {
@@ -230,7 +230,7 @@
               }
             },
             {
-              "weight": 10,
+              "weight": 9,
               "item": {
                 "id": "the_vault:trinket",
                 "count": {
