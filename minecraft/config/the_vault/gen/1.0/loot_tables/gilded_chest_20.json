@@ -174,7 +174,7 @@
                 "id": "the_vault:vault_diamond",
                 "count": {
                   "type": "uniform",
-                  "min": 1,
+                  "min": 2,
                   "max": 3
                 }
               }
