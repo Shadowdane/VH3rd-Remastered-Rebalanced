@@ -1,0 +1,102 @@
+{
+    "tile_processors": [
+        {
+            "type": "template_stack_tile",
+            "target": "@the_vault:vault_lootables",
+            "stack": [
+                "STRUCTURE_DUNGEON"
+            ]
+        },
+        {
+            "type": "template_stack_spawner",
+            "target": "the_vault:vault_spawner",
+            "stack": [
+                "STRUCTURE_DUNGEON_SMALL"
+            ]
+        }
+    ],
+    "conditional_palettes": [
+        {
+            "conditions": [
+                {
+                    "type": "objective",
+                    "objectiveId": "the_vault:cake"
+                }
+            ],
+            "palette": {
+                "tile_processors": [
+                    {
+                        "type": "placeholder",
+                        "target": "DUNGEON_DISCOVERABLE",
+                        "levels": [
+                            {
+                                "level": 0,
+                                "probability": 0.15,
+                                "success": {
+                                    "the_vault:imbuement_altar[locked=true]": 0,
+                                    "minecraft:air": 10,
+                                    "the_vault:alchemy_archive": 7
+                                },
+                                "failure": {
+                                    "minecraft:air": 1
+                                }
+                            },
+                            {
+                                "level": 60,
+                                "probability": 0.3,
+                                "success": {
+                                    "the_vault:imbuement_altar[locked=true]": 5,
+                                    "minecraft:air": 10,
+                                    "the_vault:alchemy_archive": 4
+                                },
+                                "failure": {
+                                    "minecraft:air": 1
+                                }
+                            }
+                        ]
+                    }
+                ]
+            },
+            "else": {
+                "tile_processors": [
+                    {
+                        "type": "placeholder",
+                        "target": "DUNGEON_DISCOVERABLE",
+                        "levels": [
+                            {
+                                "level": 0,
+                                "probability": 0.15,
+                                "success": {
+                                    "the_vault:imbuement_altar[locked=true]": 0,
+                                    "the_vault:vault_globe[type=common,generated=true]": 8,
+                                    "the_vault:vault_globe[type=ore,generated=true]": 8,
+                                    "the_vault:vault_globe[type=challenge,generated=true]": 6,
+                                    "the_vault:vault_globe[type=omega,generated=true]": 2,
+                                    "the_vault:alchemy_archive": 10
+                                },
+                                "failure": {
+                                    "minecraft:air": 1
+                                }
+                            },
+                            {
+                                "level": 60,
+                                "probability": 0.3,
+                                "success": {
+                                    "the_vault:imbuement_altar[locked=true]": 10,
+                                    "the_vault:vault_globe[type=common,generated=true]": 8,
+                                    "the_vault:vault_globe[type=ore,generated=true]": 8,
+                                    "the_vault:vault_globe[type=challenge,generated=true]": 6,
+                                    "the_vault:vault_globe[type=omega,generated=true]": 2,
+                                    "the_vault:alchemy_archive": 9
+                                },
+                                "failure": {
+                                    "minecraft:air": 1
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}
