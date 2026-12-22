@@ -23035,20 +23035,9 @@
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
-                "percentAbilityPowerDealt": 0.6,
+                "percentAbilityPowerDealt": 0.8,
                 "radius": 3.0,
                 "id": "fireball_1"
-              },
-              {
-                "type": "fireball",
-                "manaCost": 24,
-                "learnPointCost": 1,
-                "regretPointCost": 1,
-                "cooldownTicks": 400,
-                "unlockLevel": 0,
-                "percentAbilityPowerDealt": 0.8,
-                "radius": 3.21,
-                "id": "fireball_2"
               },
               {
                 "type": "fireball",
@@ -23058,52 +23047,52 @@
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 1.0,
-                "radius": 3.43,
-                "id": "fireball_3"
+                "radius": 3.21,
+                "id": "fireball_2"
               },
               {
                 "type": "fireball",
-                "manaCost": 28,
+                "manaCost": 29,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 1.2,
-                "radius": 3.64,
-                "id": "fireball_4"
+                "radius": 3.43,
+                "id": "fireball_3"
               },
               {
                 "type": "fireball",
-                "manaCost": 30,
+                "manaCost": 32,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 1.4,
-                "radius": 3.86,
-                "id": "fireball_5"
+                "radius": 3.64,
+                "id": "fireball_4"
               },
               {
                 "type": "fireball",
-                "manaCost": 33,
+                "manaCost": 35,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 1.6,
-                "radius": 4.07,
-                "id": "fireball_6"
+                "radius": 3.86,
+                "id": "fireball_5"
               },
               {
                 "type": "fireball",
-                "manaCost": 36,
+                "manaCost": 38,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 1.8,
-                "radius": 4.29,
-                "id": "fireball_7"
+                "radius": 4.07,
+                "id": "fireball_6"
               },
               {
                 "type": "fireball",
@@ -23113,248 +23102,259 @@
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 2.0,
-                "radius": 4.5,
-                "id": "fireball_8"
+                "radius": 4.29,
+                "id": "fireball_7"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 43,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 2.2,
-                "radius": 4.62,
-                "id": "fireball_9"
+                "radius": 4.5,
+                "id": "fireball_8"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 44,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 2.4,
-                "radius": 4.74,
-                "id": "fireball_10"
+                "radius": 4.62,
+                "id": "fireball_9"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 2.6,
-                "radius": 4.86,
-                "id": "fireball_11"
+                "radius": 4.74,
+                "id": "fireball_10"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 2.8,
-                "radius": 4.98,
-                "id": "fireball_12"
+                "radius": 4.86,
+                "id": "fireball_11"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 3.0,
-                "radius": 5.1,
-                "id": "fireball_13"
+                "radius": 4.98,
+                "id": "fireball_12"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 3.2,
-                "radius": 5.22,
-                "id": "fireball_14"
+                "radius": 5.1,
+                "id": "fireball_13"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 3.4,
-                "radius": 5.34,
-                "id": "fireball_15"
+                "radius": 5.22,
+                "id": "fireball_14"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 3.6,
-                "radius": 5.46,
-                "id": "fireball_16"
+                "radius": 5.34,
+                "id": "fireball_15"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 3.8,
-                "radius": 5.58,
-                "id": "fireball_17"
+                "radius": 5.46,
+                "id": "fireball_16"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 4.0,
-                "radius": 5.7,
-                "id": "fireball_18"
+                "radius": 5.58,
+                "id": "fireball_17"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 4.2,
-                "radius": 5.82,
-                "id": "fireball_19"
+                "radius": 5.7,
+                "id": "fireball_18"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 4.4,
-                "radius": 5.94,
-                "id": "fireball_20"
+                "radius": 5.82,
+                "id": "fireball_19"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 4.6,
-                "radius": 6.06,
-                "id": "fireball_21"
+                "radius": 5.94,
+                "id": "fireball_20"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 4.8,
-                "radius": 6.18,
-                "id": "fireball_22"
+                "radius": 6.06,
+                "id": "fireball_21"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 5.0,
-                "radius": 6.3,
-                "id": "fireball_23"
+                "radius": 6.18,
+                "id": "fireball_22"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 5.2,
-                "radius": 6.42,
-                "id": "fireball_24"
+                "radius": 6.3,
+                "id": "fireball_23"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 5.4,
-                "radius": 6.54,
-                "id": "fireball_25"
+                "radius": 6.42,
+                "id": "fireball_24"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 5.6,
-                "radius": 6.66,
-                "id": "fireball_26"
+                "radius": 6.54,
+                "id": "fireball_25"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 5.8,
-                "radius": 6.78,
-                "id": "fireball_27"
+                "radius": 6.66,
+                "id": "fireball_26"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 6.0,
-                "radius": 6.9,
-                "id": "fireball_28"
+                "radius": 6.78,
+                "id": "fireball_27"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 6.2,
-                "radius": 7.02,
-                "id": "fireball_29"
+                "radius": 6.9,
+                "id": "fireball_28"
               },
               {
                 "type": "fireball",
-                "manaCost": 42,
+                "manaCost": 45,
                 "learnPointCost": 1,
                 "regretPointCost": 1,
                 "cooldownTicks": 400,
                 "unlockLevel": 0,
                 "percentAbilityPowerDealt": 6.4,
+                "radius": 7.02,
+                "id": "fireball_29"
+              },
+              {
+                "type": "fireball",
+                "manaCost": 45,
+                "learnPointCost": 1,
+                "regretPointCost": 1,
+                "cooldownTicks": 400,
+                "unlockLevel": 0,
+                "percentAbilityPowerDealt": 6.5,
                 "radius": 7.14,
                 "id": "fireball_30"
               }

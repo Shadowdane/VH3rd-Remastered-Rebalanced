@@ -328,7 +328,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 30
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -2729,7 +2729,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 30
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -5177,7 +5177,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 30
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -7627,7 +7627,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 30
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -10028,7 +10028,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 40
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -12476,7 +12476,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 40
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -14926,7 +14926,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 30
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -17327,7 +17327,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 40
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -19775,7 +19775,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 40
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -22225,7 +22225,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 30
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -24626,7 +24626,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 40
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -27074,7 +27074,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 20
+                "count": 40
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -31925,7 +31925,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 40
+                "count": 50
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -34373,7 +34373,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 40
+                "count": 50
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -39224,7 +39224,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 40
+                "count": 60
               },
               "variables": {
                 "targetPlayerContribution": 0.0
@@ -41672,7 +41672,7 @@
               },
               "window": {
                 "type": "constant",
-                "count": 40
+                "count": 60
               },
               "variables": {
                 "targetPlayerContribution": 0.0
