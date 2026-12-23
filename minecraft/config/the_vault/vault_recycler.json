@@ -74,8 +74,8 @@
                 "stack": {
                     "item": "the_vault:vault_scrap"
                 },
-                "minCount": 7,
-                "maxCount": 14
+                "minCount": 10,
+                "maxCount": 20
             },
             "extraOutput1": {
                 "conditionalOutputs": {},
@@ -92,8 +92,8 @@
                 "stack": {
                     "item": "the_vault:vault_scrap"
                 },
-                "minCount": 10,
-                "maxCount": 20
+                "minCount": 4,
+                "maxCount": 8
             }
         },
         "the_vault:jewel": {
@@ -102,8 +102,8 @@
                 "stack": {
                     "item": "the_vault:silver_scrap"
                 },
-                "minCount": 12,
-                "maxCount": 20
+                "minCount": 6,
+                "maxCount": 12
             },
             "extraOutput1": {
                 "conditionalOutputs": {},
@@ -158,8 +158,8 @@
                 "stack": {
                     "item": "the_vault:vault_scrap"
                 },
-                "minCount": 7,
-                "maxCount": 14
+                "minCount": 10,
+                "maxCount": 20
             },
             "extraOutput1": {
                 "conditionalOutputs": [
@@ -192,8 +192,8 @@
                 "stack": {
                     "item": "the_vault:vault_scrap"
                 },
-                "minCount": 10,
-                "maxCount": 20
+                "minCount": 4,
+                "maxCount": 8
             }
         },
         "the_vault:vault_catalyst_infused": {
@@ -230,8 +230,8 @@
                 "stack": {
                     "item": "the_vault:vault_scrap"
                 },
-                "minCount": 7,
-                "maxCount": 14
+                "minCount": 10,
+                "maxCount": 20
             },
             "extraOutput1": {
                 "conditionalOutputs": [
@@ -264,8 +264,8 @@
                 "stack": {
                     "item": "the_vault:vault_scrap"
                 },
-                "minCount": 10,
-                "maxCount": 20
+                "minCount": 4,
+                "maxCount": 8
             }
         }
     }

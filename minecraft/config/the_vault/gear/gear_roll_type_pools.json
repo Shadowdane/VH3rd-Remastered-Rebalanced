@@ -236,19 +236,19 @@
         "rollTypeOutcomes": [
           {
             "value": "Rare",
-            "weight": 128
+            "weight": 176
           },
           {
             "value": "Epic",
-            "weight": 56
+            "weight": 48
           },
           {
             "value": "Omega",
-            "weight": 12
+            "weight": 10
           },
           {
             "value": "Chaotic",
-            "weight": 2
+            "weight": 1
           }
         ]
       }
@@ -259,15 +259,15 @@
         "rollTypeOutcomes": [
           {
             "value": "Common",
-            "weight": 64
+            "weight": 80
           },
           {
             "value": "Rare",
-            "weight": 30
+            "weight": 24
           },
           {
             "value": "Epic",
-            "weight": 5
+            "weight": 8
           },
           {
             "value": "Omega",
@@ -282,15 +282,15 @@
         "rollTypeOutcomes": [
           {
             "value": "Rare",
-            "weight": 74
+            "weight": 72
           },
           {
             "value": "Epic",
-            "weight": 20
+            "weight": 21
           },
           {
             "value": "Omega",
-            "weight": 6
+            "weight": 7
           }
         ]
       }
@@ -301,15 +301,15 @@
         "rollTypeOutcomes": [
           {
             "value": "Scrappy",
-            "weight": 60
+            "weight": 72
           },
           {
             "value": "Common",
-            "weight": 26
+            "weight": 15
           },
           {
             "value": "Rare",
-            "weight": 10
+            "weight": 9
           },
           {
             "value": "Epic",
@@ -627,19 +627,19 @@
         "rollTypeOutcomes": [
           {
             "value": "Rare",
-            "weight": 96
+            "weight": 72
           },
           {
             "value": "Epic",
-            "weight": 32
+            "weight": 18
           },
           {
             "value": "Omega",
-            "weight": 16
+            "weight": 8
           },
           {
             "value": "Unique",
-            "weight": 4
+            "weight": 2
           }
         ]
       }

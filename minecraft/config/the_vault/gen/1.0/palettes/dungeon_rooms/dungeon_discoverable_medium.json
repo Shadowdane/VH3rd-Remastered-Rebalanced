@@ -31,11 +31,11 @@
                         "levels": [
                             {
                                 "level": 0,
-                                "probability": 0.25,
+                                "probability": 0.35,
                                 "success": {
                                     "the_vault:imbuement_altar[locked=true]": 0,
-                                    "the_vault:alchemy_archive": 7,
-                                    "minecraft:air": 10
+                                    "the_vault:alchemy_archive": 16,
+                                    "minecraft:air": 16
                                 },
                                 "failure": {
                                     "minecraft:air": 1
@@ -43,11 +43,11 @@
                             },
                             {
                                 "level": 60,
-                                "probability": 0.5,
+                                "probability": 0.7,
                                 "success": {
-                                    "the_vault:imbuement_altar[locked=true]": 5,
-                                    "minecraft:air": 10,
-                                    "the_vault:alchemy_archive": 4
+                                    "the_vault:imbuement_altar[locked=true]": 16,
+                                    "minecraft:air": 16,
+                                    "the_vault:alchemy_archive": 16
                                 },
                                 "failure": {
                                     "minecraft:air": 1
@@ -65,14 +65,14 @@
                         "levels": [
                             {
                                 "level": 0,
-                                "probability": 0.25,
+                                "probability": 0.35,
                                 "success": {
                                     "the_vault:imbuement_altar[locked=true]": 0,
-                                    "the_vault:vault_globe[type=common,generated=true]": 8,
-                                    "the_vault:vault_globe[type=ore,generated=true]": 8,
-                                    "the_vault:vault_globe[type=challenge,generated=true]": 6,
-                                    "the_vault:vault_globe[type=omega,generated=true]": 2,
-                                    "the_vault:alchemy_archive": 10
+                                    "the_vault:vault_globe[type=common,generated=true]": 16,
+                                    "the_vault:vault_globe[type=ore,generated=true]": 12,
+                                    "the_vault:vault_globe[type=challenge,generated=true]": 8,
+                                    "the_vault:vault_globe[type=omega,generated=true]": 4,
+                                    "the_vault:alchemy_archive": 16
                                 },
                                 "failure": {
                                     "minecraft:air": 1
@@ -80,14 +80,14 @@
                             },
                             {
                                 "level": 60,
-                                "probability": 0.5,
+                                "probability": 0.7,
                                 "success": {
-                                    "the_vault:imbuement_altar[locked=true]": 10,
-                                    "the_vault:vault_globe[type=common,generated=true]": 8,
-                                    "the_vault:vault_globe[type=ore,generated=true]": 8,
-                                    "the_vault:vault_globe[type=challenge,generated=true]": 6,
-                                    "the_vault:vault_globe[type=omega,generated=true]": 2,
-                                    "the_vault:alchemy_archive": 9
+                                    "the_vault:imbuement_altar[locked=true]": 16,
+                                    "the_vault:vault_globe[type=common,generated=true]": 16,
+                                    "the_vault:vault_globe[type=ore,generated=true]": 12,
+                                    "the_vault:vault_globe[type=challenge,generated=true]": 8,
+                                    "the_vault:vault_globe[type=omega,generated=true]": 4,
+                                    "the_vault:alchemy_archive": 16
                                 },
                                 "failure": {
                                     "minecraft:air": 1
