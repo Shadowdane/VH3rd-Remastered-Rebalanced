@@ -18,7 +18,7 @@ Javelin Scatter
 - percentAttackDamageDealt: increase the value in each tier by 0.3
 
 Fireball
-- percentAbilityPowerDealt: increase the value in each tier by 0.35
+- percentAbilityPowerDealt: increase the value in each tier by 0.30
 - manaCost: increase the value in each tier by 1 (Capped at 46)
 
 Fireball Volley
