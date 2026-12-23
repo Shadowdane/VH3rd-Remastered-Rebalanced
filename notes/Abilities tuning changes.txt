@@ -1,0 +1,34 @@
+Abilities Tuning Changes
+
+
+Nova Burst
+- percentAbilityPowerDealt: increase the value in each tier by 0.3
+- radius: increase the value in each tier by 0.25
+
+Nova Slow
+- durationTicks: increase the value in each tier by 20
+- radius: increase the value in each tier by 1.0
+- damageIntervalTicks: changed to 50 for every tier
+
+Nova Dot
+- percentAbilityPowerDealt: increase the value in each tier by 0.2
+- radius: increase the value in each tier by 0.5
+
+Javelin Scatter
+- percentAttackDamageDealt: increase the value in each tier by 0.3
+
+Fireball
+- percentAbilityPowerDealt: increase the value in each tier by 0.35
+- manaCost: increase the value in each tier by 1 (Capped at 46)
+
+Fireball Volley
+- radius: increase the value in each tier by 0.15
+
+Ice Bolt Blast
+- radius: increase the value in each tier by 0.2
+- percentAttackDamageDealt: increase the value in each tier by 0.15
+
+Ice Bolt Blizzard
+- damagePerShard: increase the value in each tier by 2
+- percentAttackDamageDealt: increase the value in each tier by 0.02
+
