@@ -30,7 +30,7 @@
     "the_vault:centipede_feet": {
       "weight": 10,
       "name": "Sticky",
-      "effectText": "Hold jump while facing a wall to climb it. Jump while looking away to kick off. Hold jump as you glide into a wall to grab it instead of taking damage.",
+      "effectText": "Grants the ability to climb walls",
       "color": 3304444,
       "minCraftedUses": 15,
       "maxCraftedUses": 15,
@@ -84,7 +84,7 @@
     "the_vault:cloudy": {
       "weight": 10,
       "name": "Cloudy",
-      "effectText": "Jump eight more times in mid air. Hold jump to keep going. With a Prismatic Feather worn, a jump while not sprinting is a big feather jump and uses three.",
+      "effectText": "Grants eight extra jumps in mid air",
       "color": 3304444,
       "minCraftedUses": 15,
       "maxCraftedUses": 15,
@@ -417,7 +417,7 @@
     "the_vault:slide": {
       "weight": 10,
       "name": "Slippy",
-      "effectText": "Sneak while sprinting to slide. You keep your speed and slide over ledges.",
+      "effectText": "Grants the ability to slide while sprinting",
       "color": 3304444,
       "minCraftedUses": 15,
       "maxCraftedUses": 15,
@@ -430,7 +430,7 @@
     "the_vault:slimey": {
       "weight": 10,
       "name": "Slimey",
-      "effectText": "Hold jump as you land to bounce back up instead of taking fall damage",
+      "effectText": "Bounce on landing instead of taking fall damage",
       "color": 3304444,
       "minCraftedUses": 15,
       "maxCraftedUses": 15,

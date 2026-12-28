@@ -93,7 +93,7 @@
       },
       {
         "NAME": "minecraft:generic.attack_damage",
-        "VALUE": 1.6,
+        "VALUE": 1.75,
         "OPERATOR": "multiply"
       },
       {
@@ -115,7 +115,7 @@
       },
       {
         "NAME": "minecraft:generic.attack_damage",
-        "VALUE": 1.6,
+        "VALUE": 1.75,
         "OPERATOR": "multiply"
       },
       {
@@ -178,7 +178,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 2
+      "weight": 2,
+      "inDungeons": true
     },
     "healing": {
       "enabled": true,
@@ -189,40 +190,44 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "speed": {
       "enabled": true,
       "color": "#fff07a",
       "radius": 5.0,
-      "value": 25,
+      "value": 20,
       "intervalTicks": 0,
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "damage": {
       "enabled": true,
       "color": "#e0301f",
       "radius": 4.5,
-      "value": 30,
+      "value": 40,
       "intervalTicks": 0,
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "aegis": {
       "enabled": true,
       "color": "#7fa8d9",
       "radius": 7.0,
-      "value": 30,
+      "value": 40,
       "intervalTicks": 0,
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "poisonous": {
       "enabled": true,
@@ -233,29 +238,32 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "chilling": {
       "enabled": true,
       "color": "#62cbf2",
       "radius": 5.0,
-      "value": 30,
+      "value": 40,
       "intervalTicks": 0,
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "mana_steal": {
       "enabled": true,
       "color": "#3b5bff",
       "radius": 5.0,
       "value": 4,
-      "intervalTicks": 40,
+      "intervalTicks": 50,
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     },
     "blast_wave": {
       "enabled": true,
@@ -266,7 +274,8 @@
       "periodTicks": 160,
       "chargeTicks": 40,
       "cooldownTicks": 0,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": false
     },
     "reflect": {
       "enabled": true,
@@ -277,7 +286,8 @@
       "periodTicks": 0,
       "chargeTicks": 0,
       "cooldownTicks": 30,
-      "weight": 4
+      "weight": 4,
+      "inDungeons": true
     }
   },
   "onHits": {
