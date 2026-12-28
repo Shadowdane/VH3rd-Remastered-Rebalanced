@@ -136,7 +136,7 @@
           "weight": 2,
           "pool": [
             {
-              "weight": 5,
+              "weight": 6,
               "item": {
                 "id": "the_vault:vault_necklace",
                 "count": {
@@ -147,7 +147,7 @@
               }
             },
             {
-              "weight": 80,
+              "weight": 100,
               "item": {
                 "id": "the_vault:boots",
                 "nbt": {
@@ -161,7 +161,7 @@
               }
             },
             {
-              "weight": 80,
+              "weight": 100,
               "item": {
                 "id": "the_vault:leggings",
                 "nbt": {
@@ -175,7 +175,7 @@
               }
             },
             {
-              "weight": 80,
+              "weight": 100,
               "item": {
                 "id": "the_vault:chestplate",
                 "nbt": {
@@ -189,7 +189,7 @@
               }
             },
             {
-              "weight": 80,
+              "weight": 100,
               "item": {
                 "id": "the_vault:helmet",
                 "nbt": {
@@ -203,7 +203,7 @@
               }
             },
             {
-              "weight": 58,
+              "weight": 56,
               "item": {
                 "id": "the_vault:sword",
                 "nbt": {
@@ -217,7 +217,7 @@
               }
             },
             {
-              "weight": 58,
+              "weight": 56,
               "item": {
                 "id": "the_vault:axe",
                 "nbt": {
@@ -231,7 +231,7 @@
               }
             },
             {
-              "weight": 50,
+              "weight": 56,
               "item": {
                 "id": "the_vault:shield",
                 "nbt": {
@@ -245,7 +245,7 @@
               }
             },
             {
-              "weight": 50,
+              "weight": 56,
               "item": {
                 "id": "the_vault:wand",
                 "nbt": {
@@ -259,7 +259,7 @@
               }
             },
             {
-              "weight": 50,
+              "weight": 56,
               "item": {
                 "id": "the_vault:focus",
                 "nbt": {

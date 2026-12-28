@@ -136,7 +136,7 @@
               }
             },
             {
-              "weight": 450,
+              "weight": 300,
               "item": {
                 "id": "the_vault:jewel_pouch",
                 "count": {
@@ -152,7 +152,7 @@
                 "id": "the_vault:vault_diamond",
                 "count": {
                   "type": "uniform",
-                  "min": 1,
+                  "min": 2,
                   "max": 3
                 }
               }

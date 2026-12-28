@@ -169,7 +169,7 @@
           "weight": 4,
           "pool": [
             {
-              "weight": 5,
+              "weight": 4,
               "item": {
                 "id": "the_vault:mod_box",
                 "count": {

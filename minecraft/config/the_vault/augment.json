@@ -1,6 +1,6 @@
 {
-  "dropChance": 0.25,
-  "pieceDropChance": 0.5,
+  "dropChance": 0.35,
+  "pieceDropChance": 0.7,
   "drops": {
     "the_vault:classic_vault_ice": {
       "the_vault:augment{series:\"Snowfell\"}": 1

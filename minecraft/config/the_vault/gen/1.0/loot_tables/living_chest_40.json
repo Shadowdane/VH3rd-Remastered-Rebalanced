@@ -227,7 +227,7 @@
               }
             },
             {
-              "weight": 8,
+              "weight": 7,
               "item": {
                 "id": "the_vault:vault_god_charm",
                 "nbt": {
@@ -241,7 +241,7 @@
               }
             },
             {
-              "weight": 6,
+              "weight": 5,
               "item": {
                 "id": "the_vault:inscription",
                 "nbt": {

@@ -158,7 +158,7 @@
               }
             },
             {
-              "weight": 94,
+              "weight": 24,
               "item": {
                 "id": "the_vault:jewel_pouch",
                 "count": {
@@ -174,24 +174,35 @@
                 "id": "the_vault:vault_diamond",
                 "count": {
                   "type": "uniform",
-                  "min": 1,
+                  "min": 2,
                   "max": 3
                 }
               }
             },
             {
-              "weight": 384,
+              "weight": 336,
               "item": {
                 "id": "the_vault:dreamstone",
                 "count": {
                   "type": "uniform",
-                  "min": 1,
+                  "min": 2,
                   "max": 3
                 }
               }
             },
             {
-              "weight": 112,
+              "weight": 128,
+              "item": {
+                "id": "the_vault:key_piece",
+                "count": {
+                  "type": "uniform",
+                  "min": 1,
+                  "max": 1
+                }
+              }
+            },
+            {
+              "weight": 20,
               "item": {
                 "id": "the_vault:key_piece",
                 "count": {
@@ -230,7 +241,7 @@
               }
             },
             {
-              "weight": 10,
+              "weight": 9,
               "item": {
                 "id": "the_vault:trinket",
                 "count": {

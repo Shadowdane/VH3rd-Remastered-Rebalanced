@@ -11,7 +11,7 @@
           "weight": 1,
           "pool": [
             {
-              "weight": 32,
+              "weight": 16,
               "item": {
                 "id": "the_vault:inscription",
                 "nbt": {
@@ -25,7 +25,7 @@
               }
             },
             {
-              "weight": 128,
+              "weight": 144,
               "item": {
                 "id": "the_vault:mystery_egg",
                 "count": {
@@ -47,7 +47,7 @@
               }
             },
             {
-              "weight": 28,
+              "weight": 32,
               "item": {
                 "id": "the_vault:vault_god_charm",
                 "nbt": {

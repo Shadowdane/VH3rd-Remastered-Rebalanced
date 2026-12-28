@@ -236,11 +236,11 @@
         "rollTypeOutcomes": [
           {
             "value": "Rare",
-            "weight": 200
+            "weight": 176
           },
           {
             "value": "Epic",
-            "weight": 50
+            "weight": 48
           },
           {
             "value": "Omega",
@@ -259,15 +259,15 @@
         "rollTypeOutcomes": [
           {
             "value": "Common",
-            "weight": 64
+            "weight": 80
           },
           {
             "value": "Rare",
-            "weight": 16
+            "weight": 24
           },
           {
             "value": "Epic",
-            "weight": 4
+            "weight": 8
           },
           {
             "value": "Omega",
@@ -282,15 +282,15 @@
         "rollTypeOutcomes": [
           {
             "value": "Rare",
-            "weight": 16
+            "weight": 72
           },
           {
             "value": "Epic",
-            "weight": 8
+            "weight": 21
           },
           {
             "value": "Omega",
-            "weight": 4
+            "weight": 7
           }
         ]
       }
@@ -305,11 +305,11 @@
           },
           {
             "value": "Common",
-            "weight": 12
+            "weight": 15
           },
           {
             "value": "Rare",
-            "weight": 6
+            "weight": 9
           },
           {
             "value": "Epic",
@@ -328,15 +328,15 @@
         "rollTypeOutcomes": [
           {
             "value": "Rare",
-            "weight": 12
+            "weight": 74
           },
           {
             "value": "Epic",
-            "weight": 6
+            "weight": 21
           },
           {
             "value": "Omega",
-            "weight": 1
+            "weight": 5
           }
         ]
       }
@@ -401,15 +401,19 @@
         "rollTypeOutcomes": [
           {
             "value": "Common",
-            "weight": 64
+            "weight": 50
           },
           {
             "value": "Rare",
-            "weight": 32
+            "weight": 30
           },
           {
             "value": "Epic",
-            "weight": 16
+            "weight": 18
+          },
+          {
+            "value": "Omega",
+            "weight": 2
           }
         ]
       }
@@ -623,19 +627,19 @@
         "rollTypeOutcomes": [
           {
             "value": "Rare",
-            "weight": 96
+            "weight": 72
           },
           {
             "value": "Epic",
-            "weight": 32
+            "weight": 18
           },
           {
             "value": "Omega",
-            "weight": 16
+            "weight": 8
           },
           {
             "value": "Unique",
-            "weight": 4
+            "weight": 2
           }
         ]
       }
